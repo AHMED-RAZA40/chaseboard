@@ -1,0 +1,31 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.chaseboard {
+    border: 2px solid black;
+    width: 90vmin;
+    height: 90vmin;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.chaseboard div {
+    width: calc(100% / 8);
+    height: calc(100% / 8);
+    font-size:50px;
+    text-align:center;
+    text-shadow:2px 1px white;
+}
+
+.a {
+    background-color: white;
+}
+
+.b {
+    background-color: black;
+}
